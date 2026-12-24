@@ -28,6 +28,10 @@ This plugin is developed for ClassicPress, but will likely work on WordPress.
 
 ## Changelog
 
+### [Version 2.1.9](https://github.com/azurecurve/azrcrv-smtp/releases/tag/v2.1.9)
+
+* Update UpdateClient.class.php to 2.6.0.
+
 ### [Version 2.1.8](https://github.com/azurecurve/azrcrv-smtp/releases/tag/v2.1.8)
 
 * Update readme.md and remove readme.txt (not required for ClassicPress).

@@ -3,7 +3,7 @@
  * ------------------------------------------------------------------------------
  * Plugin Name:		SMTP
  * Description:		Simple Mail Transport Protocol (SMTP) plugin.
- * Version:			2.1.8
+ * Version:			2.1.9
  * Requires CP:		1.0
  * Requires PHP:	8.2
  * Author:			azurecurve
